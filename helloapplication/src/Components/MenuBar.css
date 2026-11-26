@@ -1,0 +1,6 @@
+/* MenuBar.css */
+.menubar { background: white; display: flex; justify-content: space-between; align-items: center; padding: 20px; border-radius: 12px; }
+.logo { font-size: 28px; font-weight: bold; }
+.menubar nav { display: flex; gap: 25px; }
+.menubar nav a { text-decoration: none; color: #222; }
+.btn-connexion { background: #3b82f6; color: white; border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; }
